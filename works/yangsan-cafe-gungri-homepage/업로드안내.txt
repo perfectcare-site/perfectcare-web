@@ -1,0 +1,1 @@
+압축을 풀면 index.html과 images 폴더가 있습니다. index.html은 게시글 페이지 파일이며, images 폴더에는 본문 사진 20장이 01.png~20.png 순서로 들어 있습니다. 기존 홈페이지 파일을 덮어쓰지 않도록 별도 페이지 경로에 게시글과 images 폴더를 함께 올려주세요. 페이지 예시 경로: /works/yangsan-cafe-gungri/
