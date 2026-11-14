@@ -658,4 +658,58 @@
   <changefreq>monthly</changefreq>
   <priority>0.8</priority>
 </url>
+<url>
+  <loc>https://perfectcareclean.com/works/regular-cleaning/</loc>
+  <lastmod>2026-11-14</lastmod>
+  <changefreq>monthly</changefreq>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://perfectcareclean.com/works/deep-cleaning/</loc>
+  <lastmod>2026-11-11</lastmod>
+  <changefreq>monthly</changefreq>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://perfectcareclean.com/works/gimhae-daedong-regular-cleaning/</loc>
+  <lastmod>2026-09-12</lastmod>
+  <changefreq>monthly</changefreq>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://perfectcareclean.com/works/yangsan-sanmak-restroom-deep-cleaning/</loc>
+  <lastmod>2026-09-15</lastmod>
+  <changefreq>monthly</changefreq>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://perfectcareclean.com/works/yangsan-jeungsan-hospital-floor-stripping/</loc>
+  <lastmod>2026-09-16</lastmod>
+  <changefreq>monthly</changefreq>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://perfectcareclean.com/works/regular-cleaning/yangsan-seokgye-office/</loc>
+  <lastmod>2026-09-28</lastmod>
+  <changefreq>monthly</changefreq>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://perfectcareclean.com/works/regular-cleaning/gimhae-juchon-restroom/</loc>
+  <lastmod>2026-11-05</lastmod>
+  <changefreq>monthly</changefreq>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://perfectcareclean.com/works/deep-cleaning/yangsan-wondong-gungri-cafe/</loc>
+  <lastmod>2026-11-11</lastmod>
+  <changefreq>monthly</changefreq>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://perfectcareclean.com/works/regular-cleaning/gimhae-sangdong-office/</loc>
+  <lastmod>2026-11-14</lastmod>
+  <changefreq>monthly</changefreq>
+  <priority>0.80</priority>
+</url>
 </urlset>
