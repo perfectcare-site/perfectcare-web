@@ -21,86 +21,155 @@
 <link rel="stylesheet" href="/assets/css/home-v2.css">
 <script type="application/ld+json">
 {
-  "@context":"https://schema.org",
-  "@graph":[
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@type":["LocalBusiness","CleaningService"],
-      "@id":"https://perfectcareclean.com/#business",
-      "name":"퍼펙트케어",
-      "alternateName":"퍼펙트케어 양산점",
-      "description":"양산·김해·부산 사업장 정기청소, 사무실청소, 화장실청소, 대청소, 에어컨 분해청소 전문 업체",
-      "url":"https://perfectcareclean.com/",
-      "telephone":"+82-10-7246-5626",
-      "taxID":"542-02-03709",
-      "priceRange":"무료 방문견적 후 안내",
-      "currenciesAccepted":"KRW",
-      "image":"https://perfectcareclean.com/assets/images/home-v2/hero-gimhae-office.webp",
-      "logo":"https://perfectcareclean.com/assets/images/perfectcare-logo.jpg",
-      "address":{
-        "@type":"PostalAddress",
-        "streetAddress":"상북면 양산대로 1228",
-        "addressLocality":"양산시",
-        "addressRegion":"경상남도",
-        "postalCode":"50565",
-        "addressCountry":"KR"
-      },
-      "areaServed":[
-        {"@type":"City","name":"양산"},
-        {"@type":"City","name":"김해"},
-        {"@type":"City","name":"부산"}
+      "@type": [
+        "LocalBusiness",
+        "CleaningService"
       ],
-      "contactPoint":{
-        "@type":"ContactPoint",
-        "telephone":"+82-10-7246-5626",
-        "contactType":"customer service",
-        "areaServed":"KR",
-        "availableLanguage":"Korean"
+      "@id": "https://perfectcareclean.com/#business",
+      "name": "퍼펙트케어",
+      "alternateName": "퍼펙트케어 양산점",
+      "description": "양산·김해·부산 사업장 정기청소, 사무실청소, 화장실청소, 대청소, 에어컨 분해청소 전문 업체",
+      "url": "https://perfectcareclean.com/",
+      "telephone": "+82-10-7246-5626",
+      "taxID": "542-02-03709",
+      "priceRange": "무료 방문견적 후 안내",
+      "currenciesAccepted": "KRW",
+      "image": "https://perfectcareclean.com/assets/images/home-v2/hero-gimhae-office.webp",
+      "logo": "https://perfectcareclean.com/assets/images/perfectcare-logo.jpg",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "상북면 양산대로 1228",
+        "addressLocality": "양산시",
+        "addressRegion": "경상남도",
+        "postalCode": "50565",
+        "addressCountry": "KR"
       },
-      "hasOfferCatalog":{
-        "@type":"OfferCatalog",
-        "name":"퍼펙트케어 사업장 청소 서비스",
-        "itemListElement":[
-          {"@type":"Offer","itemOffered":{"@type":"Service","name":"정기청소","url":"https://perfectcareclean.com/services/regular-cleaning/"}},
-          {"@type":"Offer","itemOffered":{"@type":"Service","name":"사무실청소","url":"https://perfectcareclean.com/services/office-cleaning/"}},
-          {"@type":"Offer","itemOffered":{"@type":"Service","name":"화장실청소","url":"https://perfectcareclean.com/services/restroom-cleaning/"}},
-          {"@type":"Offer","itemOffered":{"@type":"Service","name":"에어컨 분해청소","url":"https://perfectcareclean.com/services/aircon-cleaning/"}}
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "양산"
+        },
+        {
+          "@type": "City",
+          "name": "김해"
+        },
+        {
+          "@type": "City",
+          "name": "부산"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+82-10-7246-5626",
+        "contactType": "customer service",
+        "areaServed": "KR",
+        "availableLanguage": "Korean"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "퍼펙트케어 사업장 청소 서비스",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "정기청소",
+              "url": "https://perfectcareclean.com/services/regular-cleaning/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "사무실청소",
+              "url": "https://perfectcareclean.com/services/office-cleaning/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "화장실청소",
+              "url": "https://perfectcareclean.com/services/restroom-cleaning/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "에어컨 분해청소",
+              "url": "https://perfectcareclean.com/services/aircon-cleaning/"
+            }
+          }
         ]
-      }
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "08:00",
+          "closes": "20:00"
+        }
+      ]
     },
     {
-      "@type":"FAQPage",
-      "@id":"https://perfectcareclean.com/#faq",
-      "mainEntity":[
+      "@type": "FAQPage",
+      "@id": "https://perfectcareclean.com/#faq",
+      "mainEntity": [
         {
-          "@type":"Question",
-          "name":"정기청소 비용은 어떻게 정해지나요?",
-          "acceptedAnswer":{"@type":"Answer","text":"사업장 규모와 오염도, 직원 수와 방문객 이용량, 작업 범위와 동선에 따라 달라집니다. 모든 견적은 현장을 직접 확인하는 무료 방문견적을 기준으로 안내드립니다."}
+          "@type": "Question",
+          "name": "정기청소 비용은 어떻게 정해지나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "사업장 규모와 오염도, 직원 수와 방문객 이용량, 작업 범위와 동선에 따라 달라집니다. 모든 견적은 현장을 직접 확인하는 무료 방문견적을 기준으로 안내드립니다."
+          }
         },
         {
-          "@type":"Question",
-          "name":"정기청소는 주 1회부터 주 6회까지 가능한가요?",
-          "acceptedAnswer":{"@type":"Answer","text":"네. 사업장 운영시간과 이용량에 따라 주 1회부터 주 6회까지 상담할 수 있습니다. 매일 관리가 필요한 곳은 주 5~6회, 작은 사무실은 주 1~2회처럼 현장에 맞는 주기를 제안합니다."}
+          "@type": "Question",
+          "name": "정기청소는 주 1회부터 주 6회까지 가능한가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. 사업장 운영시간과 이용량에 따라 주 1회부터 주 6회까지 상담할 수 있습니다. 매일 관리가 필요한 곳은 주 5~6회, 작은 사무실은 주 1~2회처럼 현장에 맞는 주기를 제안합니다."
+          }
         },
         {
-          "@type":"Question",
-          "name":"야간이나 주말 작업도 가능한가요?",
-          "acceptedAnswer":{"@type":"Answer","text":"사업장 운영에 지장이 없도록 운영시간 전후나 야간·주말 작업도 상담할 수 있습니다. 작업 가능한 시간과 인력 일정은 현장과 지역에 따라 달라지므로 상담 시 먼저 확인합니다."}
+          "@type": "Question",
+          "name": "야간이나 주말 작업도 가능한가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "사업장 운영에 지장이 없도록 운영시간 전후나 야간·주말 작업도 상담할 수 있습니다. 작업 가능한 시간과 인력 일정은 현장과 지역에 따라 달라지므로 상담 시 먼저 확인합니다."
+          }
         },
         {
-          "@type":"Question",
-          "name":"세금계산서 발행이 가능한가요?",
-          "acceptedAnswer":{"@type":"Answer","text":"사업자등록번호 542-02-03709로 사업을 운영하고 있습니다. 세금계산서 발행이 필요한 경우 상담 시 말씀해 주시면 발행 절차를 안내드립니다."}
+          "@type": "Question",
+          "name": "세금계산서 발행이 가능한가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "사업자등록번호 542-02-03709로 사업을 운영하고 있습니다. 세금계산서 발행이 필요한 경우 상담 시 말씀해 주시면 발행 절차를 안내드립니다."
+          }
         },
         {
-          "@type":"Question",
-          "name":"무료 방문견적은 어떻게 진행되나요?",
-          "acceptedAnswer":{"@type":"Answer","text":"전화(010-7246-5626) 또는 문의 페이지로 지역, 업종, 공간 규모를 알려주시면 방문 일정을 잡습니다. 현장을 직접 확인한 뒤 작업 범위와 관리 주기, 견적을 안내드리며 방문견적은 무료입니다."}
+          "@type": "Question",
+          "name": "무료 방문견적은 어떻게 진행되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "전화(010-7246-5626) 또는 문의 페이지로 지역, 업종, 공간 규모를 알려주시면 방문 일정을 잡습니다. 현장을 직접 확인한 뒤 작업 범위와 관리 주기, 견적을 안내드리며 방문견적은 무료입니다."
+          }
         }
       ]
     }
   ]
 }
-</script>
+  </script>
 </head>
 <body>
 <a class="skip" href="#main">본문 바로가기</a>
