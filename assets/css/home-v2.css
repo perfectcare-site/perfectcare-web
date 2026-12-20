@@ -145,6 +145,7 @@
 .pc-v2-final-box{display:flex;align-items:center;justify-content:space-between;gap:28px;border:1px solid var(--line);border-radius:24px;background:#fff;padding:34px 38px;box-shadow:0 16px 44px rgba(18,34,71,.08)}
 .pc-v2-final-box h2{margin:0 0 6px;font-size:31px;letter-spacing:-.035em;color:var(--navy2)}
 .pc-v2-final-box p{margin:0;color:var(--muted)}
+.pc-v2-final-box .pc-v2-btn{padding:0 20px}
 
 .float-actions{position:fixed;right:22px;bottom:22px;display:flex;gap:10px;z-index:1000}
 .float-actions .float-call{position:static;right:auto;bottom:auto;display:inline-flex;align-items:center;justify-content:center}
@@ -187,6 +188,7 @@
  .pc-v2-region{padding:30px 24px}
  .pc-v2-region-grid{grid-template-columns:1fr}
  .pc-v2-final-box{align-items:flex-start;flex-direction:column;padding:28px 24px}
+ .pc-v2-final-box .pc-v2-btn{padding:0 14px;font-size:15px}
  .float-actions{left:12px;right:12px;bottom:12px;gap:6px;justify-content:flex-end;flex-wrap:wrap}
  .float-actions .float-call,.float-sms,.float-talk{padding:11px 13px;font-size:13px}
 }
