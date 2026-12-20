@@ -22,19 +22,83 @@
 <script type="application/ld+json">
 {
   "@context":"https://schema.org",
-  "@type":"LocalBusiness",
-  "name":"퍼펙트케어",
-  "url":"https://perfectcareclean.com/",
-  "telephone":"+82-10-7246-5626",
-  "taxID":"542-02-03709",
-  "address":{
-    "@type":"PostalAddress",
-    "streetAddress":"상북면 양산대로 1228",
-    "addressLocality":"양산시",
-    "addressRegion":"경상남도",
-    "addressCountry":"KR"
-  },
-  "areaServed":["양산","김해","부산"]
+  "@graph":[
+    {
+      "@type":["LocalBusiness","CleaningService"],
+      "@id":"https://perfectcareclean.com/#business",
+      "name":"퍼펙트케어",
+      "alternateName":"퍼펙트케어 양산점",
+      "description":"양산·김해·부산 사업장 정기청소, 사무실청소, 화장실청소, 대청소, 에어컨 분해청소 전문 업체",
+      "url":"https://perfectcareclean.com/",
+      "telephone":"+82-10-7246-5626",
+      "taxID":"542-02-03709",
+      "priceRange":"무료 방문견적 후 안내",
+      "currenciesAccepted":"KRW",
+      "image":"https://perfectcareclean.com/assets/images/home-v2/hero-gimhae-office.webp",
+      "logo":"https://perfectcareclean.com/assets/images/perfectcare-logo.jpg",
+      "address":{
+        "@type":"PostalAddress",
+        "streetAddress":"상북면 양산대로 1228",
+        "addressLocality":"양산시",
+        "addressRegion":"경상남도",
+        "postalCode":"50565",
+        "addressCountry":"KR"
+      },
+      "areaServed":[
+        {"@type":"City","name":"양산"},
+        {"@type":"City","name":"김해"},
+        {"@type":"City","name":"부산"}
+      ],
+      "contactPoint":{
+        "@type":"ContactPoint",
+        "telephone":"+82-10-7246-5626",
+        "contactType":"customer service",
+        "areaServed":"KR",
+        "availableLanguage":"Korean"
+      },
+      "hasOfferCatalog":{
+        "@type":"OfferCatalog",
+        "name":"퍼펙트케어 사업장 청소 서비스",
+        "itemListElement":[
+          {"@type":"Offer","itemOffered":{"@type":"Service","name":"정기청소","url":"https://perfectcareclean.com/services/regular-cleaning/"}},
+          {"@type":"Offer","itemOffered":{"@type":"Service","name":"사무실청소","url":"https://perfectcareclean.com/services/office-cleaning/"}},
+          {"@type":"Offer","itemOffered":{"@type":"Service","name":"화장실청소","url":"https://perfectcareclean.com/services/restroom-cleaning/"}},
+          {"@type":"Offer","itemOffered":{"@type":"Service","name":"에어컨 분해청소","url":"https://perfectcareclean.com/services/aircon-cleaning/"}}
+        ]
+      }
+    },
+    {
+      "@type":"FAQPage",
+      "@id":"https://perfectcareclean.com/#faq",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"정기청소 비용은 어떻게 정해지나요?",
+          "acceptedAnswer":{"@type":"Answer","text":"사업장 규모와 오염도, 직원 수와 방문객 이용량, 작업 범위와 동선에 따라 달라집니다. 모든 견적은 현장을 직접 확인하는 무료 방문견적을 기준으로 안내드립니다."}
+        },
+        {
+          "@type":"Question",
+          "name":"정기청소는 주 1회부터 주 6회까지 가능한가요?",
+          "acceptedAnswer":{"@type":"Answer","text":"네. 사업장 운영시간과 이용량에 따라 주 1회부터 주 6회까지 상담할 수 있습니다. 매일 관리가 필요한 곳은 주 5~6회, 작은 사무실은 주 1~2회처럼 현장에 맞는 주기를 제안합니다."}
+        },
+        {
+          "@type":"Question",
+          "name":"야간이나 주말 작업도 가능한가요?",
+          "acceptedAnswer":{"@type":"Answer","text":"사업장 운영에 지장이 없도록 운영시간 전후나 야간·주말 작업도 상담할 수 있습니다. 작업 가능한 시간과 인력 일정은 현장과 지역에 따라 달라지므로 상담 시 먼저 확인합니다."}
+        },
+        {
+          "@type":"Question",
+          "name":"세금계산서 발행이 가능한가요?",
+          "acceptedAnswer":{"@type":"Answer","text":"사업자등록번호 542-02-03709로 사업을 운영하고 있습니다. 세금계산서 발행이 필요한 경우 상담 시 말씀해 주시면 발행 절차를 안내드립니다."}
+        },
+        {
+          "@type":"Question",
+          "name":"무료 방문견적은 어떻게 진행되나요?",
+          "acceptedAnswer":{"@type":"Answer","text":"전화(010-7246-5626) 또는 문의 페이지로 지역, 업종, 공간 규모를 알려주시면 방문 일정을 잡습니다. 현장을 직접 확인한 뒤 작업 범위와 관리 주기, 견적을 안내드리며 방문견적은 무료입니다."}
+        }
+      ]
+    }
+  ]
 }
 </script>
 </head>
@@ -73,7 +137,7 @@
 <div class="pc-v2-container pc-v2-hero-grid">
   <div class="pc-v2-hero-copy">
     <div class="pc-v2-kicker">PERFECT CARE · BUSINESS CLEANING</div>
-    <h1>실제 현장사진으로<br><em>청소 결과를 보여드립니다</em></h1>
+    <h1 class="pc-v2-hero-title"><span class="pc-v2-hero-region">양산·김해·부산</span> <em>정기청소·사무실청소</em> <span class="pc-v2-hero-tag">실제 현장사진으로 청소 결과를 보여드립니다</span></h1>
     <p>사무실, 화장실, 카페, 병원 등 사업장마다 이용환경과 오염 정도가 다릅니다. 퍼펙트케어는 실제 공간을 확인하고 필요한 범위에 맞춰 정기청소와 집중관리를 진행합니다.</p>
     <div class="pc-v2-actions">
       <a class="pc-v2-btn pc-v2-btn-dark" href="/contact/">청소 상담하기</a>
@@ -125,22 +189,22 @@
 
   <div class="pc-v2-service-grid">
     <a class="pc-v2-service-card" href="/services/office-cleaning/">
-      <div class="pc-v2-service-photo"><img src="/assets/images/home-v2/service-office.webp" alt="김해 사무실청소 실제 현장"></div>
+      <div class="pc-v2-service-photo"><img src="/assets/images/home-v2/service-office.webp" alt="김해 사무실청소 실제 현장" loading="lazy" decoding="async"></div>
       <div class="pc-v2-service-info"><small>OFFICE</small><h3>사무실청소</h3><p>회의실, 업무공간, 통로, 응접공간 등 반복 관리가 필요한 사업장.</p></div>
     </a>
 
     <a class="pc-v2-service-card" href="/services/restroom-cleaning/">
-      <div class="pc-v2-service-photo"><img src="/assets/images/home-v2/service-restroom.webp" alt="김해 기업체 화장실 정기청소 실제 현장"></div>
+      <div class="pc-v2-service-photo"><img src="/assets/images/home-v2/service-restroom.webp" alt="김해 기업체 화장실 정기청소 실제 현장" loading="lazy" decoding="async"></div>
       <div class="pc-v2-service-info"><small>RESTROOM</small><h3>화장실청소</h3><p>양변기, 소변기, 세면대, 바닥 등 이용량이 높은 공용공간 관리.</p></div>
     </a>
 
     <a class="pc-v2-service-card" href="/works/deep-cleaning/yangsan-wondong-gungri-cafe/">
-      <div class="pc-v2-service-photo"><img src="/assets/images/home-v2/service-cafe.webp" alt="양산 카페 바닥청소 실제 현장"></div>
+      <div class="pc-v2-service-photo"><img src="/assets/images/home-v2/service-cafe.webp" alt="양산 카페 바닥청소 실제 현장" loading="lazy" decoding="async"></div>
       <div class="pc-v2-service-info"><small>CAFE</small><h3>카페청소</h3><p>좌석공간과 동선, 바닥의 누적 오염을 확인하고 필요한 범위를 집중 관리.</p></div>
     </a>
 
     <a class="pc-v2-service-card" href="/works/yangsan-jeungsan-hospital-floor-stripping/">
-      <div class="pc-v2-service-photo"><img src="/assets/images/home-v2/service-hospital.webp" alt="양산 병원 바닥청소 실제 현장"></div>
+      <div class="pc-v2-service-photo"><img src="/assets/images/home-v2/service-hospital.webp" alt="양산 병원 바닥청소 실제 현장" loading="lazy" decoding="async"></div>
       <div class="pc-v2-service-info"><small>HOSPITAL</small><h3>병원청소</h3><p>대기공간과 이동동선 등 깔끔한 관리가 필요한 사업장 바닥과 공용공간.</p></div>
     </a>
   </div>
@@ -156,12 +220,12 @@
   <div class="pc-v2-before-grid">
     <div class="pc-v2-ba-card">
       <span class="pc-v2-ba-label">BEFORE</span>
-      <img src="/assets/images/home-v2/before-cafe.webp" alt="양산 원동리 궁리 카페 바닥청소 전 오염 상태">
+      <img src="/assets/images/home-v2/before-cafe.webp" alt="양산 원동리 궁리 카페 바닥청소 전 오염 상태" loading="lazy" decoding="async">
       <div class="pc-v2-ba-caption"><strong>작업 전</strong><span>홀 바닥에 반복 사용으로 누적된 검은 오염과 자국이 확인됩니다.</span></div>
     </div>
     <div class="pc-v2-ba-card">
       <span class="pc-v2-ba-label after">AFTER</span>
-      <img src="/assets/images/home-v2/after-cafe.webp" alt="양산 원동리 궁리 카페 바닥청소 후">
+      <img src="/assets/images/home-v2/after-cafe.webp" alt="양산 원동리 궁리 카페 바닥청소 후" loading="lazy" decoding="async">
       <div class="pc-v2-ba-caption"><strong>작업 후</strong><span>카페 좌석공간과 이동동선의 바닥을 전체적으로 정돈한 상태입니다.</span></div>
     </div>
   </div>
@@ -201,22 +265,22 @@
 
   <div class="pc-v2-works-grid">
     <a class="pc-v2-work-card" href="/works/regular-cleaning/gimhae-sangdong-office/">
-      <img src="/assets/images/home-v2/work-gimhae-sangdong.webp" alt="김해 상동 사무실 정기청소">
+      <img src="/assets/images/home-v2/work-gimhae-sangdong.webp" alt="김해 상동 사무실 정기청소" loading="lazy" decoding="async">
       <div class="pc-v2-work-info"><small>김해 · 정기청소</small><h3>김해 상동 사무실 정기청소</h3><p>회의실, 업무공간, 응접공간과 이동 통로의 바닥을 중심으로 관리한 현장.</p></div>
     </a>
 
     <a class="pc-v2-work-card" href="/works/regular-cleaning/gimhae-juchon-restroom/">
-      <img src="/assets/images/home-v2/work-gimhae-juchon.webp" alt="김해 주촌 기업체 화장실 정기청소">
+      <img src="/assets/images/home-v2/work-gimhae-juchon.webp" alt="김해 주촌 기업체 화장실 정기청소" loading="lazy" decoding="async">
       <div class="pc-v2-work-info"><small>김해 · 정기청소</small><h3>김해 주촌 기업체 화장실 정기청소</h3><p>양변기, 세면대, 바닥과 공용공간의 관리 상태를 기록한 실제 현장.</p></div>
     </a>
 
     <a class="pc-v2-work-card" href="/works/deep-cleaning/yangsan-wondong-gungri-cafe/">
-      <img src="/assets/images/home-v2/work-yangsan-wondong-cafe.webp" alt="양산 원동리 궁리 카페 바닥청소">
+      <img src="/assets/images/home-v2/work-yangsan-wondong-cafe.webp" alt="양산 원동리 궁리 카페 바닥청소" loading="lazy" decoding="async">
       <div class="pc-v2-work-info"><small>양산 · 대청소</small><h3>양산 원동리 궁리 카페 바닥청소</h3><p>홀과 화분 주변 바닥의 누적 오염을 집중 관리한 카페 현장.</p></div>
     </a>
 
     <a class="pc-v2-work-card" href="/works/yangsan-jeungsan-hospital-floor-stripping/">
-      <img src="/assets/images/home-v2/work-yangsan-hospital.webp" alt="양산 증산 병원 바닥청소">
+      <img src="/assets/images/home-v2/work-yangsan-hospital.webp" alt="양산 증산 병원 바닥청소" loading="lazy" decoding="async">
       <div class="pc-v2-work-info"><small>양산 · 대청소</small><h3>양산 증산 병원 바닥 집중관리</h3><p>대기공간과 이동 동선의 바닥 상태를 확인하고 집중 관리한 현장.</p></div>
     </a>
   </div>
@@ -234,6 +298,37 @@
       <a class="pc-v2-region-card" href="/areas/gimhae/"><strong>김해</strong><span>상동 · 주촌 · 대동산단 · 진영 · 어방 · 내외동 · 장유 등<br>사무실 · 기업체 · 화장실 · 상가 정기청소</span></a>
       <a class="pc-v2-region-card" href="/areas/busan/"><strong>부산</strong><span>강서 · 녹산 · 사상 · 명지 · 서면 · 연산 · 동래 · 센텀 등<br>사무실 · 상가 · 병원 · 공용공간 청소</span></a>
     </div>
+  </div>
+</div>
+</section>
+
+<section class="pc-v2-section pc-v2-faq" id="faq">
+<div class="pc-v2-container">
+  <div class="pc-v2-kicker">FAQ</div>
+  <h2 class="pc-v2-title">자주 묻는 질문</h2>
+  <p class="pc-v2-lead">정기청소 비용, 방문 횟수, 무료 방문견적에 대해 자주 문의하시는 내용을 정리했습니다.</p>
+
+  <div class="pc-v2-faq-list">
+    <details class="pc-v2-faq-item" open>
+      <summary>정기청소 비용은 어떻게 정해지나요?</summary>
+      <p>사업장 규모와 오염도, 직원 수와 방문객 이용량, 작업 범위와 동선에 따라 달라집니다. 모든 견적은 현장을 직접 확인하는 무료 방문견적을 기준으로 안내드립니다.</p>
+    </details>
+    <details class="pc-v2-faq-item">
+      <summary>정기청소는 주 1회부터 주 6회까지 가능한가요?</summary>
+      <p>네. 사업장 운영시간과 이용량에 따라 주 1회부터 주 6회까지 상담할 수 있습니다. 매일 관리가 필요한 곳은 주 5~6회, 작은 사무실은 주 1~2회처럼 현장에 맞는 주기를 제안합니다.</p>
+    </details>
+    <details class="pc-v2-faq-item">
+      <summary>야간이나 주말 작업도 가능한가요?</summary>
+      <p>사업장 운영에 지장이 없도록 운영시간 전후나 야간·주말 작업도 상담할 수 있습니다. 작업 가능한 시간과 인력 일정은 현장과 지역에 따라 달라지므로 상담 시 먼저 확인합니다.</p>
+    </details>
+    <details class="pc-v2-faq-item">
+      <summary>세금계산서 발행이 가능한가요?</summary>
+      <p>사업자등록번호 542-02-03709로 사업을 운영하고 있습니다. 세금계산서 발행이 필요한 경우 상담 시 말씀해 주시면 발행 절차를 안내드립니다.</p>
+    </details>
+    <details class="pc-v2-faq-item">
+      <summary>무료 방문견적은 어떻게 진행되나요?</summary>
+      <p>전화(010-7246-5626) 또는 문의 페이지로 지역, 업종, 공간 규모를 알려주시면 방문 일정을 잡습니다. 현장을 직접 확인한 뒤 작업 범위와 관리 주기, 견적을 안내드리며 방문견적은 무료입니다.</p>
+    </details>
   </div>
 </div>
 </section>
